@@ -1,0 +1,16 @@
+name: Synthetic quality
+on:
+  pull_request:
+    branches: [app-control]
+permissions: {}
+jobs:
+  docs-release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - run: test "$GITHUB_REPOSITORY_ID" = 1496718664
+  unit-tests:
+    runs-on: macos-15
+    timeout-minutes: 2
+    steps:
+      - run: test "$GITHUB_REPOSITORY_ID" = 1496718664

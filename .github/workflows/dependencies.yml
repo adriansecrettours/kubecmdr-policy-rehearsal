@@ -1,0 +1,11 @@
+name: Synthetic dependencies
+on:
+  pull_request:
+    branches: [app-control]
+permissions: {}
+jobs:
+  dependencies:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - run: test "$GITHUB_REPOSITORY_ID" = 1496718664
